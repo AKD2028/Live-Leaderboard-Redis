@@ -1,0 +1,35 @@
+{
+  "name": "live-leaderboard-redis",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build" : "rimraf ./dist && npx tsc",
+    "predev" : "npm run build",
+    "dev" : "npx tsc -w & nodemon ./dist/index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AKD2028/Live-Leaderboard-Redis.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/AKD2028/Live-Leaderboard-Redis/issues"
+  },
+  "homepage": "https://github.com/AKD2028/Live-Leaderboard-Redis#readme",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "ioredis": "^6.2.0",
+    "rimraf": "^6.1.6"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.12",
+    "nodemon": "^3.1.14",
+    "typescript": "^7.1.2"
+  }
+}
